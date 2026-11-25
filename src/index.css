@@ -1,0 +1,3 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background: var(--bg, #f4f6f9); color: var(--text, #1d2433); }
+button { font-family: inherit; }
