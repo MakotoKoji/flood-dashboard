@@ -1,5 +1,5 @@
 
-import './AIReport.css';
+import './AIreport.css';
 
 const riskConfig = {
   SAFE: {

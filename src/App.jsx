@@ -6,7 +6,7 @@ import {
 import { bleSupported, connectDevice } from './lib/ble';
 import { summarize, THRESHOLDS, STATUS } from './lib/stats';
 import { analyzeWithAI } from './lib/openrouter';
-import AIReport from './components/AIReport';
+import AIReport from './components/AIreport';
 import './App.css';
 
 const fmt = (v, unit = '') => (v === null || v === undefined ? '—' : `${v}${unit}`);
