@@ -1,5 +1,5 @@
 // Keep in sync with the thresholds in the ESP32 firmware
-export const THRESHOLDS = { sensorHeight: 200, warning: 100, danger: 150 };
+export const THRESHOLDS = { sensorHeight: 25, warning: 10, danger: 17 };
 export const STATUS = ['SAFE', 'WARNING', 'DANGER'];
 
 const r1 = (v) => (v === null ? null : Math.round(v * 10) / 10);
